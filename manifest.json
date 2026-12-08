@@ -1,0 +1,25 @@
+{
+  "name": "E-Rapor SMP Al Mas'udiyyah Bandungan",
+  "short_name": "E-Rapor SMP",
+  "description": "Aplikasi E-Rapor Digital SMP Al Mas'udiyyah Bandungan",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f9",
+  "theme_color": "#146c43",
+  "icons": [
+    {
+      "src": "https://lh3.googleusercontent.com/d/1vOaWS4eKZhTQ_oNyKq6RuOt8hhyr8k2S=s192",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://lh3.googleusercontent.com/d/1vOaWS4eKZhTQ_oNyKq6RuOt8hhyr8k2S=s512",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
