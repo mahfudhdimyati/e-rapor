@@ -49,5 +49,12 @@
       });
     }
   </script>
+  <script>
+  window.addEventListener('message', function (event) {
+    if (event.data && event.data.type === 'ERAPOR_SET_TITLE' && event.data.title) {
+      document.title = event.data.title;
+    }
+  });
+</script>
 </body>
 </html>
